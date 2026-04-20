@@ -3,9 +3,52 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Aplikasi Pengaduan Sarana</title>
+    <title>Aplikasi Pengaduan Aspirasi</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --pink-main: #e91e63;
+            --pink-hover: #d81b60;
+            --pink-soft: #fce4ec;
+        }
+
+        .bg-pink {
+            background-color: var(--pink-main) !important;
+        }
+
+        .text-pink {
+            color: var(--pink-main) !important;
+        }
+
+        .nav-active {
+            background-color: white !important;
+            color: var(--pink-main) !important;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            font-weight: 600;
+        }
+
+        .nav-inactive {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .nav-inactive:hover {
+            color: white;
+        }
+
+        .btn-pink-outline {
+            border: 1px solid white;
+            color: white;
+        }
+
+        .btn-pink-outline:hover {
+            background-color: white;
+            color: var(--pink-main);
+        }
+    </style>
 </head>
 
 <body class="bg-light m-0">
@@ -25,8 +68,8 @@
             <a href="'.$href.'"
                class="d-block text-decoration-none px-3 py-2 mb-2 '.(
                    $active
-                    ? 'bg-white text-primary shadow-sm rounded-3 fw-semibold'
-                    : 'text-white text-opacity-75'
+                    ? 'nav-active'
+                    : 'nav-inactive'
                ).'">
                 '.$label.'
             </a>
@@ -45,11 +88,11 @@
         <div class="row g-0 vh-100">
 
             {{-- SIDEBAR --}}
-            <aside class="col-12 col-md-3 col-lg-2 bg-primary d-flex flex-column vh-100">
+            <aside class="col-12 col-md-3 col-lg-2 bg-pink d-flex flex-column vh-100">
 
                 <div class="p-3 border-bottom border-white border-opacity-25">
                     <div class="text-white fw-bold">LaporSekolah</div>
-                    <small class="text-white-50">Laporan Siswa</small>
+                    <small class="text-white-50">Pengaduan Sekolah</small>
                 </div>
 
                 <div class="px-3 pt-3 flex-grow-1">
@@ -75,7 +118,7 @@
 
                         <form method="POST" action="{{ route('logout') }}" class="mt-3">
                             @csrf
-                            <button type="submit" class="btn btn-outline-light btn-sm w-100 rounded-pill">
+                            <button type="submit" class="btn btn-pink-outline btn-sm w-100 rounded-pill">
                                 Logout
                             </button>
                         </form>
@@ -87,7 +130,7 @@
             {{-- MAIN --}}
             <main class="col-12 col-md-9 col-lg-10 vh-100 overflow-auto">
 
-                {{-- TOPBAR KOSONG --}}
+                {{-- TOPBAR --}}
                 <div class="bg-white border-bottom" style="height:56px;"></div>
 
                 {{-- CONTENT --}}

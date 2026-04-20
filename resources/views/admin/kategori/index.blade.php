@@ -12,10 +12,10 @@
             <div class="d-flex flex-wrap gap-2 align-items-center">
                 <form class="d-flex gap-2" method="GET" action="/admin/kategori">
                     <input name="q" value="{{ $q ?? '' }}" class="form-control" placeholder="Cari nama kategori">
-                    <button class="btn btn-outline-primary">Cari</button>
+                    <button class="btn btn-outline-danger">Cari</button>
                 </form>
 
-                <a href="/admin/kategori/create" class="btn btn-primary rounded-pill px-4">
+                <a href="/admin/kategori/create" class="btn bg-danger-subtle rounded-pill px-4">
                     + Tambah Kategori
                 </a>
             </div>

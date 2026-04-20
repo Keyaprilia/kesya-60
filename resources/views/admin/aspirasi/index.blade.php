@@ -13,10 +13,10 @@
                 <form class="d-flex gap-2" method="GET" action="/admin/aspirasi">
                     <input name="q" value="{{ $q ?? '' }}" class="form-control"
                         placeholder="Cari nama siswa / NISN">
-                    <button class="btn btn-outline-primary">Cari</button>
+                    <button class="btn btn-outline-danger">Cari</button>
                 </form>
 
-                <span class="badge text-bg-primary rounded-pill px-3 py-2">
+                <span class="badge bg-danger-subtle rounded-pill px-3 py-2">
                     Total: {{ $aspirasis->total() }}
                 </span>
             </div>

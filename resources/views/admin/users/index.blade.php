@@ -13,12 +13,12 @@
                 <form class="d-flex gap-2" method="GET" action="/admin/users">
                     <input name="q" value="{{ $q ?? '' }}" class="form-control"
                         placeholder="Cari nama / NISN / kelas">
-                    <button type="submit" class="btn btn-outline-primary">
+                    <button type="submit" class="btn btn-outline-danger">
                         Cari
                     </button>
                 </form>
 
-                <a href="/admin/users/create" class="btn btn-primary rounded-pill px-4">
+                <a href="/admin/users/create" class="btn bg-danger-subtle rounded-pill px-4">
                     + Tambah Siswa
                 </a>
             </div>
