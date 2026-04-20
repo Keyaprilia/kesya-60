@@ -14,7 +14,7 @@ class AdminSeeder extends Seeder
         User::updateOrCreate(
             ['username' => '1234567890'],
             [
-                'name' => 'Putra Adi',
+                'name' => 'Seno Atmawidjaya',
                 'role' => 'admin',
                 'kelas' => null,
                 'password' => Hash::make('password'),

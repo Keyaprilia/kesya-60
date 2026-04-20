@@ -5,7 +5,7 @@
     <div class="col-12 col-md-8 col-lg-7 col-xl-6 mx-auto">
         <div class="card shadow-sm border-0 rounded-4">
             <div class="card-body p-4 p-md-5">
-                <h3 class="text-center mb-4 fw-bold text-primary">Daftar Akun SuaraKu</h3>
+                <h3 class="text-center mb-4 fw-bold text-primary">Daftar Akun LaporSekolah</h3>
 
                 <form method="POST" action="{{ route('register') }}">
                     @csrf
