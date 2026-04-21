@@ -83,13 +83,13 @@
                         @csrf
                         <label class="form-label small text-muted mb-2">Update Status</label>
                         <div class="d-flex flex-wrap gap-2">
-                            <select name="status" class="form-select form-select-lg" style="max-width: 260px;">
+                            <select name="status" class="form-select form-select" style="max-width: 260px;">
                                 <option value="menunggu" {{ $aspirasi->status=='menunggu'?'selected':'' }}>Menunggu</option>
                                 <option value="proses" {{ $aspirasi->status=='proses'?'selected':'' }}>Proses</option>
                                 <option value="selesai" {{ $aspirasi->status=='selesai'?'selected':'' }}>Selesai</option>
                                 <option value="ditolak" {{ $aspirasi->status=='ditolak'?'selected':'' }}>Ditolak</option>
                             </select>
-                            <button class="btn btn-warning btn-lg rounded-pill px-4">
+                            <button class="btn btn-warning rounded-pill px-4">
                                 Update
                             </button>
                         </div>

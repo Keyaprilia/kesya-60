@@ -12,10 +12,10 @@
             <div class="d-flex flex-wrap gap-2 align-items-center">
                 <form class="d-flex gap-2" method="GET" action="/admin/kategori">
                     <input name="q" value="{{ $q ?? '' }}" class="form-control" placeholder="Cari nama kategori">
-                    <button class="btn btn-outline-primary">Cari</button>
+                    <button class="btn btn-outline-danger">Cari</button>
                 </form>
 
-                <a href="/admin/kategori/create" class="btn btn-primary rounded-pill px-4">
+                <a href="/admin/kategori/create" class="btn bg-danger rounded-pill px-4">
                     + Tambah Kategori
                 </a>
             </div>
@@ -48,12 +48,12 @@
                                     <td class="text-end pe-4">
                                         <div class="d-inline-flex gap-2">
                                             <a href="/admin/kategori/{{ $k->id }}"
-                                                class="btn btn-info btn-sm rounded-pill px-3 text-white">
+                                                class="btn btn-outline-info btn-sm rounded-pill px-3">
                                                 Detail
                                             </a>
 
                                             <a href="/admin/kategori/{{ $k->id }}/edit"
-                                                class="btn btn-warning btn-sm rounded-pill px-3">
+                                                class="btn btn-outline-warning btn-sm rounded-pill px-3">
                                                 Edit
                                             </a>
 
@@ -61,7 +61,7 @@
                                                 class="d-inline" onsubmit="return confirm('Yakin hapus kategori ini?')">
                                                 @csrf
                                                 @method('DELETE')
-                                                <button class="btn btn-danger btn-sm rounded-pill px-3">
+                                                <button class="btn btn-outline-danger btn-sm rounded-pill px-3">
                                                     Hapus
                                                 </button>
                                             </form>

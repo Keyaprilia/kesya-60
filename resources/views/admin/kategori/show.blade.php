@@ -13,7 +13,7 @@
             <a href="/admin/kategori" class="btn btn-outline-secondary rounded-pill px-4">
                 ← Kembali
             </a>
-            <a href="/admin/kategori/{{ $kategori->id }}/edit" class="btn btn-warning rounded-pill px-4">
+            <a href="/admin/kategori/{{ $kategori->id }}/edit" class="btn btn-outline-warning rounded-pill px-4">
                 Edit
             </a>
         </div>

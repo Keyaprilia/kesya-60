@@ -12,7 +12,7 @@ class AdminSeeder extends Seeder
     {
 
         User::updateOrCreate(
-            ['username' => '1234567890'],
+            ['username' => '1111111111'],
             [
                 'name' => 'Seno Atmawidjaya',
                 'role' => 'admin',

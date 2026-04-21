@@ -25,7 +25,7 @@
                       onsubmit="return confirm('Yakin ingin menghapus aspirasi ini?')">
                     @csrf
                     @method('DELETE')
-                    <button type="submit" class="btn btn-danger rounded-pill px-4">
+                    <button type="submit" class="btn btn-outline-danger rounded-pill px-4">
                         Hapus
                     </button>
                 </form>

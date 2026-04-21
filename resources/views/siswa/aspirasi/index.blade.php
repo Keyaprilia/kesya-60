@@ -17,12 +17,12 @@
                     value="{{ $q ?? '' }}"
                     class="form-control"
                     placeholder="Cari kategori / lokasi / status">
-                <button type="submit" class="btn btn-outline-primary">
+                <button type="submit" class="btn btn-outline-danger">
                     Cari
                 </button>
             </form>
 
-            <a href="/aspirasi/create" class="btn btn-primary rounded-pill px-4">
+            <a href="/aspirasi/create" class="btn btn-danger rounded-pill px-4">
                 + Tambah Aspirasi
             </a>
         </div>
@@ -37,7 +37,7 @@
     @endif
 
     <div class="d-flex justify-content-end mb-3">
-        <span class="badge text-bg-primary rounded-pill px-3 py-2">
+        <span class="badge text-bg-danger rounded-pill px-3 py-2">
             Total: {{ $aspirasis->total() }}
         </span>
     </div>
@@ -82,13 +82,13 @@
                                     <td class="text-end pe-4">
                                         <div class="d-inline-flex gap-2 flex-wrap justify-content-end">
                                             <a href="/aspirasi/{{ $a->id }}"
-                                               class="btn btn-info btn-sm rounded-pill px-3 text-white">
+                                               class="btn btn-outline-info btn-sm rounded-pill px-3 ">
                                                 Detail
                                             </a>
 
                                             @if($a->status === 'menunggu')
                                                 <a href="/aspirasi/{{ $a->id }}/edit"
-                                                   class="btn btn-warning btn-sm rounded-pill px-3">
+                                                   class="btn btn-outline-warning btn-sm rounded-pill px-3">
                                                     Edit
                                                 </a>
 
@@ -99,7 +99,7 @@
                                                     @csrf
                                                     @method('DELETE')
                                                     <button type="submit"
-                                                            class="btn btn-danger btn-sm rounded-pill px-3">
+                                                            class="btn btn-outline-danger btn-sm rounded-pill px-3">
                                                         Hapus
                                                     </button>
                                                 </form>
@@ -132,7 +132,7 @@
                         @endif
                     </div>
                 </div>
-                <a href="/aspirasi/create" class="btn btn-primary rounded-pill px-4">
+                <a href="/aspirasi/create" class="btn btn-danger rounded-pill px-4">
                     + Tambah Aspirasi
                 </a>
             </div>

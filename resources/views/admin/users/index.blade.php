@@ -5,20 +5,20 @@
 
         <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
             <div>
-                <h4 class="fw-bold mb-1">Manajemen Siswa</h4>
-                <div class="text-muted">Kelola data user siswa.</div>
+                <h4 class="fw-bold mb-1">Data Pengguna</h4>
+                <div class="text-muted">Kelola data pengguna siswa.</div>
             </div>
 
             <div class="d-flex flex-wrap gap-2 align-items-center">
                 <form class="d-flex gap-2" method="GET" action="/admin/users">
                     <input name="q" value="{{ $q ?? '' }}" class="form-control"
                         placeholder="Cari nama / NISN / kelas">
-                    <button type="submit" class="btn btn-outline-primary">
+                    <button type="submit" class="btn btn-outline-danger">
                         Cari
                     </button>
                 </form>
 
-                <a href="/admin/users/create" class="btn btn-primary rounded-pill px-4">
+                <a href="/admin/users/create" class="btn bg-danger rounded-pill px-4">
                     + Tambah Siswa
                 </a>
             </div>
@@ -55,19 +55,19 @@
                                     <td class="text-end pe-4">
                                         <div class="d-inline-flex gap-2 align-items-center">
                                             <a href="/admin/users/{{ $u->id }}"
-                                                class="btn btn-info btn-sm rounded-pill px-3 text-white">
+                                                class="btn btn-outline-info btn-sm rounded-pill px-3">
                                                 Detail
                                             </a>
 
                                             <a href="/admin/users/{{ $u->id }}/edit"
-                                                class="btn btn-warning btn-sm rounded-pill px-3">
+                                                class="btn btn-outline-warning btn-sm rounded-pill px-3">
                                                 Edit
                                             </a>
 
                                             <form method="POST" action="/admin/users/{{ $u->id }}" class="d-inline">
                                                 @csrf
                                                 @method('DELETE')
-                                                <button class="btn btn-danger btn-sm rounded-pill px-3"
+                                                <button class="btn btn-outline-danger btn-sm rounded-pill px-3"
                                                     onclick="return confirm('Hapus siswa ini?')"
                                                     {{ $u->id == auth()->id() ? 'disabled' : '' }}>
                                                     Hapus

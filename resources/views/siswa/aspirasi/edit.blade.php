@@ -91,10 +91,10 @@
                         </div>
 
                         <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
-                            <a href="/aspirasi" class="btn btn-light border rounded-pill px-4">
+                            <a href="/aspirasi" class="btn btn-outline-danger rounded-pill px-4">
                                 Batal
                             </a>
-                            <button class="btn btn-primary btn-lg rounded-pill px-5">
+                            <button class="btn btn-outline-primary rounded-pill px-5">
                                 Simpan Perubahan
                             </button>
                         </div>
